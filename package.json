@@ -17,6 +17,6 @@
     "supabase": "^2.120.0",
     "@electric-sql/pglite": "^0.5.11",
     "libpg-query": "^18.2.0",
-    "deno": "^2.9.6"
+    "deno": "^2.9.10"
   }
 }
